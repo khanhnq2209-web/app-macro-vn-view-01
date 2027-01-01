@@ -1,12 +1,12 @@
 code,group,status,label,score,last_score,score_min,score_max,stale,measured,measured_unit,measure_text,detail,pillar,weight,info,show_level,weight_used,contribution,profile,segment
-deposit_12m_big4,B3,orange,Xấu,-1.0,-1.0,-2.0,2.0,False,0.47500000000000053,điểm %,thay đổi so cùng kỳ năm trước,,Lãi suất và thanh khoản,0.05,False,True,0.25,-0.25,theo_doi_bds_01,nha_o
+deposit_12m_big4,B3,orange,Xấu,-1.0,-1.0,-2.0,2.0,False,0.47500000000000053,điểm %,thay đổi so cùng kỳ năm trước,,Lãi suất và thanh khoản,0.05,False,True,0.5,-0.5,theo_doi_bds_01,nha_o
 interbank_on,B3,yellow,Trung tính,,0.0,-2.0,2.0,True,3.0119999999999996,%,trung bình 20 ngày,,Lãi suất và thanh khoản,0.05,False,True,0.0,,theo_doi_bds_01,nha_o
-refi_rate,B3,yellow,Trung tính,0.0,0.0,-2.0,2.0,False,0.0,điểm %,thay đổi so cùng kỳ năm trước,,Lãi suất và thanh khoản,0.05,False,True,0.25,0.0,theo_doi_bds_01,nha_o
+refi_rate,B3,yellow,Trung tính,0.0,0.0,-2.0,2.0,False,0.0,điểm %,thay đổi so cùng kỳ năm trước,,Lãi suất và thanh khoản,0.05,False,True,0.5,0.0,theo_doi_bds_01,nha_o
 fedwatch_12m,A1,red,Rất xấu,,-2.0,-2.0,2.0,True,82.49942016601572,bps,,,Lãi suất và thanh khoản,0.05,False,True,0.0,,theo_doi_bds_01,nha_o
 credit_yoy,B4,yellow,Trung tính,,0.0,-2.0,2.0,True,17.37630434782613,%,,,Tín dụng,0.1,False,True,0.0,,theo_doi_bds_01,nha_o
 credit_to_m2,B4,red,Rất xấu,,-2.0,-2.0,2.0,True,98.6426322723146,%,,,Tín dụng,0.1,False,True,0.0,,theo_doi_bds_01,nha_o
 gdp_yoy_published,B1,green_strong,Rất tốt,,2.0,-2.0,2.0,True,8.39,%,,,Thu nhập và hạ tầng,0.1,False,True,0.0,,theo_doi_bds_01,nha_o
-public_investment_ytd_yoy,D2,green,Tốt,1.0,1.0,-2.0,2.0,False,20.869612284721796,%,,,Thu nhập và hạ tầng,0.1,False,True,0.5,0.5,theo_doi_bds_01,nha_o
+public_investment_ytd_yoy,D2,green,Tốt,,1.0,-2.0,2.0,True,20.869612284721796,%,,,Thu nhập và hạ tầng,0.1,False,True,0.0,,theo_doi_bds_01,nha_o
 fx_vcb,B2,green_strong,Rất tốt,,2.0,-2.0,2.0,True,-1.5111446921042715,%,% thay đổi so 91 ngày trước,,Tỷ giá,0.2,False,True,0.0,,theo_doi_bds_01,nha_o
 fx_central,B2,red,Xấu,,-1.0,-1.0,1.0,True,25629.0,VND/USD,,,Tỷ giá,0.0,True,True,0.0,,theo_doi_bds_01,nha_o
 cpi_yoy,B2,orange,Xấu,,-1.0,-2.0,2.0,True,4.89,%,,,Lạm phát,0.2,False,True,0.0,,theo_doi_bds_01,nha_o
@@ -14,11 +14,11 @@ effr,A1,red,Xấu,,-1.0,-1.0,1.0,True,3.88,%,,,Lãi suất và thanh khoản,0.0
 govbond_10y,B3,red,Xấu,,-1.0,-1.0,1.0,True,4.506492,%,,,Lãi suất và thanh khoản,0.0,True,True,0.0,,theo_doi_bds_01,nha_o
 cpi_housing_yoy,B2,red,Xấu,,-1.0,-1.0,1.0,True,6.6,%,,,Thu nhập và hạ tầng,0.0,True,True,0.0,,theo_doi_bds_01,nha_o
 fdi_registered_ytd,E1,green_strong,Rất tốt,,2.0,-2.0,2.0,True,49.10095487818729,%,"tổng 12 tháng, % so cùng kỳ",,FDI và cầu thuê,0.125,False,True,0.0,,theo_doi_bds_01,kcn
-fdi_disbursed,E1,green,Tốt,1.0,1.0,-2.0,2.0,False,11.454992915206198,%,"tổng 12 tháng, % so cùng kỳ",,FDI và cầu thuê,0.125,False,True,0.2,0.2,theo_doi_bds_01,kcn
+fdi_disbursed,E1,green,Tốt,,1.0,-2.0,2.0,True,11.454992915206198,%,"tổng 12 tháng, % so cùng kỳ",,FDI và cầu thuê,0.125,False,True,0.0,,theo_doi_bds_01,kcn
 export_yoy,B1,green_strong,Rất tốt,,2.0,-2.0,2.0,True,24.241028589820814,%,trung bình 3 tháng,,Sản xuất và thương mại,0.125,False,True,0.0,,theo_doi_bds_01,kcn
 pmi_vn,B1,green_strong,Rất tốt,,2.0,-2.0,2.0,True,52.666666666666664,điểm,trung bình 3 tháng,,Sản xuất và thương mại,0.125,False,True,0.0,,theo_doi_bds_01,kcn
-public_investment_ytd_yoy,D2,green,Tốt,1.0,1.0,-2.0,2.0,False,20.869612284721796,%,,,Hạ tầng,0.25,False,True,0.4,0.4,theo_doi_bds_01,kcn
-deposit_12m_big4,B3,orange,Xấu,-1.0,-1.0,-2.0,2.0,False,0.47500000000000053,điểm %,thay đổi so cùng kỳ năm trước,,Chi phí vốn,0.25,False,True,0.4,-0.4,theo_doi_bds_01,kcn
+public_investment_ytd_yoy,D2,green,Tốt,,1.0,-2.0,2.0,True,20.869612284721796,%,,,Hạ tầng,0.25,False,True,0.0,,theo_doi_bds_01,kcn
+deposit_12m_big4,B3,orange,Xấu,-1.0,-1.0,-2.0,2.0,False,0.47500000000000053,điểm %,thay đổi so cùng kỳ năm trước,,Chi phí vốn,0.25,False,True,1.0,-1.0,theo_doi_bds_01,kcn
 rate_diff_vnd_usd,B3,orange,Xấu,,-1.0,-2.0,2.0,True,-0.7709999999999999,điểm %,trung bình 20 ngày,,Chênh lệch lãi suất,0.2,False,True,0.0,,theo_doi_ty_gia_lai_suat,ty_gia
 usd_broad,A1,yellow,Trung tính,,0.0,-2.0,2.0,True,0.5755231162099195,%,% thay đổi so 91 ngày trước,,USD và Fed,0.1,False,True,0.0,,theo_doi_ty_gia_lai_suat,ty_gia
 fedwatch_12m,A1,red,Rất xấu,,-2.0,-2.0,2.0,True,82.49942016601572,bps,,,USD và Fed,0.1,False,True,0.0,,theo_doi_ty_gia_lai_suat,ty_gia
@@ -48,7 +48,7 @@ credit_to_m2,B4,red,Xấu,,-1.0,-1.0,1.0,True,98.6426322723146,%,,,Thanh khoản
 brent_vnd,A2,red,Rất xấu,,-2.0,-2.0,2.0,True,56.54113080124055,%,% lệch so trung bình 5 năm,,Giá dầu,0.33333333333333337,False,True,0.0,,theo_doi_dau_khi,dau_khi
 lng_asia,A2,yellow,Trung tính,,0.0,-2.0,2.0,True,6.194300708281153,%,% lệch so trung bình 5 năm,,Khí LNG,0.33333333333333337,False,True,0.0,,theo_doi_dau_khi,dau_khi
 copper_imf,A3,yellow,Trung tính,,0.0,-2.0,2.0,True,5.058947637935374,%,% thay đổi so 3 tháng trước,,Cầu toàn cầu,0.33333333333333337,False,True,0.0,,theo_doi_dau_khi,dau_khi
-gpr,A5,red,Xấu,-1.0,-1.0,-1.0,1.0,False,146.2098999023438,điểm,,,Cầu toàn cầu,0.0,True,True,0.0,,theo_doi_dau_khi,dau_khi
+gpr,A5,red,Xấu,,-1.0,-1.0,1.0,True,146.2098999023438,điểm,,,Cầu toàn cầu,0.0,True,True,0.0,,theo_doi_dau_khi,dau_khi
 oil_vol,A2,red,Xấu,,-1.0,-1.0,1.0,True,48.4,điểm,,,Cầu toàn cầu,0.0,True,True,0.0,,theo_doi_dau_khi,dau_khi
 us_indpro,A5,red,Xấu,,-1.0,-1.0,1.0,True,103.0682,điểm,,,Cầu toàn cầu,0.0,True,True,0.0,,theo_doi_dau_khi,dau_khi
 brent,A2,red,Xấu,,-1.0,-1.0,1.0,True,125.44,USD/thùng,,,Giá dầu,0.0,True,True,0.0,,theo_doi_dau_khi,dau_khi
